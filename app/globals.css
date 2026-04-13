@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 223 18% 8%;
+  --card: 220 17% 12%;
+  --border: 216 16% 22%;
+  --text: 210 40% 98%;
+  --muted: 220 12% 70%;
+  --success: 140 70% 45%;
+  --error: 355 76% 58%;
+  --warning: 42 100% 55%;
+  --accent: 202 92% 56%;
+}
+
+body {
+  background: radial-gradient(circle at top, #121828 0%, #0f1118 50%, #0b0d12 100%);
+  color: hsl(var(--text));
+}
+
+.surface {
+  @apply bg-card/80 border border-border backdrop-blur-sm shadow-[0_8px_30px_rgba(0,0,0,0.3)];
+}
